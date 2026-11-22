@@ -87,3 +87,7 @@
 :root, :root * {
   font-family: "JetBrainsMono Nerd Font", monospace !important;
 }
+
+#urlbar-input {
+  font-weight: normal !important;
+}

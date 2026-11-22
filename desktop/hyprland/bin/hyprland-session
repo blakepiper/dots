@@ -13,17 +13,13 @@ fi
 bash "$backend" prepare
 export XDG_CURRENT_DESKTOP=Hyprland XDG_SESSION_DESKTOP=Hyprland XDG_SESSION_TYPE=wayland
 export TERMINAL=workstation-hyprland-terminal MOZ_ENABLE_WAYLAND=1
-export HYPRLAND_APP_FONTCONFIG_FILE=${FONTCONFIG_FILE:-/etc/fonts/fonts.conf}
-if [[ -r "$XDG_CONFIG_HOME/hypr/fontconfig.conf" ]]; then
-    export FONTCONFIG_FILE="$XDG_CONFIG_HOME/hypr/fontconfig.conf"
-fi
 # Called by the EXIT trap.
 # shellcheck disable=SC2329
 cleanup() {
     bash "$backend" stop || true
     dbus-update-activation-environment DISPLAY= WAYLAND_DISPLAY= HYPRLAND_INSTANCE_SIGNATURE= \
         XDG_CURRENT_DESKTOP= XDG_SESSION_DESKTOP= XDG_SESSION_TYPE= TERMINAL= MOZ_ENABLE_WAYLAND= \
-        HYPRLAND_SESSION_BACKEND= HYPRLAND_APP_FONTCONFIG_FILE= "FONTCONFIG_FILE=$HYPRLAND_APP_FONTCONFIG_FILE" || true
+        HYPRLAND_SESSION_BACKEND= || true
 }
 trap 'cleanup' EXIT
 compositor_command=(Hyprland)

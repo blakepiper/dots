@@ -4,14 +4,14 @@ This is the Lua session with Quickshell's workspace, calendar and system-control
 
 | Source | Destination or use |
 | --- | --- |
-| `config/hypr/` | Merge into `~/.config/hypr/` for the compositor, fonts, locker, idle handling and night light. |
+| `config/hypr/` | Merge into `~/.config/hypr/` for the compositor, locker, idle handling and night light. |
 | `config/quickshell/` | Merge into `~/.config/quickshell/`, keeping `shell.qml` and its samplers together. |
 | `config/wofi/` | Merge into `~/.config/wofi/` for both menus. |
 | `bin/` | Put the selected commands on PATH, typically in `~/.local/bin/`. |
 | [Ghostty](../../terminal/ghostty/README.md) | Merge the shared configuration and Hyprland overlay into `~/.config/ghostty/`. |
 | [Desktop Settings](settings/README.md) | Keep its GTK app and runtime helpers available for Super+S and the bar. |
 
-The launchers and config paths honor `XDG_CONFIG_HOME`. Hyprland 0.57.2 and Quickshell 0.3.2 with Qt 6.12 supplied the capture. Install a Hyprland release with the 0.57 Lua API and a Quickshell build with Hyprland, PipeWire and Wayland integration. The bar uses Terminus (TTF) and JetBrainsMono Nerd Font. The `hypr/fontconfig.conf` file selects Tamsyn Bold for general session apps. Install Tamsyn separately and start via `hyprland-session` to select it only for this session.
+The launchers and config paths honor `XDG_CONFIG_HOME`. Hyprland 0.57.2 and Quickshell 0.3.2 with Qt 6.12 supplied the capture. Install a Hyprland release with the 0.57 Lua API and a Quickshell build with Hyprland, PipeWire and Wayland integration. Quickshell, Wofi and Desktop Settings use JetBrainsMono Nerd Font. For other desktop apps, apply the shared GTK and Fontconfig settings. [Shared font settings](../common/README.md)
 
 ### Shortcuts and panels
 

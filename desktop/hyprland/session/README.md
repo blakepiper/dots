@@ -1,6 +1,6 @@
 # Hyprland session backends
 
-Use `HYPRLAND_SESSION_BACKEND=systemd hyprland-session` for the systemd setup, or `hyprland-session` for direct supervision with the default portable backend. Run it from a login shell outside a desktop. The wrapper selects the optional Tamsyn Fontconfig file, starts Hyprland with its watchdog when available and cleans up the chosen backend after the compositor exits.
+Use `HYPRLAND_SESSION_BACKEND=systemd hyprland-session` for the systemd setup, or `hyprland-session` for direct supervision with the default portable backend. Run it from a login shell outside a desktop. The wrapper starts Hyprland with its watchdog when available and cleans up the chosen backend after the compositor exits.
 
 Copy the selected backend directory into `~/.config/hypr/session/<backend>/` and put the [Hyprland helpers](../bin/) on PATH. The Lua startup hook invokes `workstation-hyprland-session`, which uses the same backend. Both backends need the login's private `XDG_RUNTIME_DIR` and D-Bus session. They start Quickshell, wallpaper and Hypridle, with Hyprsunset and the Settings watcher when their tools are available.
 

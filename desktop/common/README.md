@@ -14,16 +14,16 @@ D-Bus, logind/elogind, PAM, udev and application daemons are distinct dependenci
 
 `config/gtk/settings.ini` is the single shared source for `~/.config/gtk-3.0/settings.ini` and `~/.config/gtk-4.0/settings.ini`: merge its `gtk-font-name` value into both target files. It selects JetBrainsMono Nerd Font at 10 pt. GTK 3 and GTK 4 had identical files on the captured machine; this collection stores one copy.
 
-`config/fontconfig/` maps to `~/.config/fontconfig/`, preserving `fonts.conf` and `conf.d/99-jetbrains-mono.conf`. The alias file selects JetBrainsMono Nerd Font for serif and sans-serif and JetBrainsMono Nerd Font Mono for monospace. `fonts.conf` retains synthetic oblique/bold handling, antialiasing, slight hinting and disabled subpixel rendering. These settings are shared across desktops; KDE and Konsole still have their application-specific font settings.
+`config/fontconfig/` maps to `~/.config/fontconfig/`, preserving `fonts.conf` and `conf.d/99-jetbrains-mono.conf`. The alias file selects JetBrainsMono Nerd Font for serif, sans-serif and system UI and JetBrainsMono Nerd Font Mono for monospace. `fonts.conf` retains synthetic oblique/bold handling, antialiasing, slight hinting and disabled subpixel rendering. These settings are shared across desktops; KDE and Konsole still have their application-specific font settings.
 
-Install the JetBrainsMono Nerd Font families separately. The files contain no username, connector or output IDs. Merge with target font/GTK preferences rather than replacing unrelated settings. GTK appearance can also depend on the target desktop's settings service. Captured versions: GTK 3.24.52, GTK 4.20.4 and Fontconfig 2.18.3.
+On Arch, install `ttf-jetbrains-mono-nerd`, which includes both families. On other systems, install the corresponding Nerd Fonts release. The files contain no username, connector or output IDs. Merge with target font/GTK preferences rather than replacing unrelated settings. GTK appearance can also depend on the target desktop's settings service. Captured versions: GTK 3.24.52, GTK 4.20.4 and Fontconfig 2.18.3.
 
 Snapshot `snapshot-07`, captured 2026-10-03 from local files; no source commit is available. Source paths, source hashes and collection base commit are in [sources.json](../../docs/sources.json). The identical GTK sources are shared with the extra trailing blank line removed; the alias file is unchanged; `fonts.conf` only has trailing whitespace removed.
 
 | Collection file | SHA-256 |
 | --- | --- |
 | `desktop/common/config/gtk/settings.ini` | `e63b5fe0e20b6a0915e151e2d9efb409b8f9a4d8795b81988266f2cbde4b97cb` |
-| `desktop/common/config/fontconfig/conf.d/99-jetbrains-mono.conf` | `3e677f2312d66603952ec91b194f84a119c3745ed16973b959667012df788463` |
+| `desktop/common/config/fontconfig/conf.d/99-jetbrains-mono.conf` | `2634e4451deeffd29f05e1ae8ffde7fe3312287394f393e10f89362ce813db77` |
 | `desktop/common/config/fontconfig/fonts.conf` | `432e2ec71bccf2e27889eb1511763ede5b93a8d7b4df65874e84449163d7ff68` |
 
 GTK settings parsed as INI and Fontconfig XML parsed with xmllint. The existing local aliases resolve to the requested font families with `fc-match`. No GTK or Fontconfig settings were activated from the collection.

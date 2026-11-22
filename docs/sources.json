@@ -706,6 +706,15 @@
       "commit": "9f42496a7a6d633cee92ebbb178f3c2a87dbe066",
       "description": "Capture the current Starship command prompt configuration with its Arch OS segment and balanced glyph padding.",
       "validation": "TOML parsed with Python tomllib; source and collection SHA-256 hashes match. No prompt settings activated."
+    },
+    "snapshot-32": {
+      "captured": "2026-11-22",
+      "commit": "5aae36b3e9e26a0df4ab09e5b0b5525df3f8736d",
+      "description": "Apply the JetBrains Mono Nerd Font preference to the shared and Hyprland configs and remove the session-only bitmap override.",
+      "removed_files": [
+        "desktop/hyprland/config/hypr/fontconfig.conf"
+      ],
+      "validation": "Bash, JavaScript, QML, TOML, JSON, Ghostty and Fontconfig checks. No desktop settings activated."
     }
   },
   "files": [
@@ -2777,9 +2786,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/environments/hyprland.nix",
       "source_sha256": "2d1b56fe4fb371b745f3b8880378d84aa6dc179d8b9f6ef017c411f65042e599",
-      "sha256": "6a3fcc9463f4ead2ce1c8301c0436d03ddb2dabdb9d22d29415bd6935ffce55f",
+      "sha256": "85da6b5bcf5cb48114b3d0aa0b0ff544a08b1cff4df6570510181500e661ffa4",
       "changes": [
-        "Adapt the TTY launcher to the existing session backend selector, watchdog launcher and scoped Fontconfig environment."
+        "Adapt the TTY launcher to the existing session backend selector, watchdog launcher and scoped Fontconfig environment.",
+        "Stop selecting the old session-only font override."
       ],
       "previous_captures": [
         {
@@ -4276,9 +4286,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/environments/hyprland.nix",
       "source_sha256": "2d1b56fe4fb371b745f3b8880378d84aa6dc179d8b9f6ef017c411f65042e599",
-      "sha256": "6c35872d464bf5db2dd536814fe3e0b69406a795874b8c30294b60bd3b5d434f",
+      "sha256": "464b0c9cf4fa2ab3b989eba338577af1992b30b4fb5e72a7fcbe0892de9462d7",
       "changes": [
-        "Import the Hyprland session environment for user services and restore the prior font selection on exit."
+        "Import the Hyprland session environment for user services and restore the prior font selection on exit.",
+        "Keep standard Fontconfig environment propagation."
       ],
       "previous_captures": [
         {
@@ -4302,9 +4313,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/environments/hyprland.nix",
       "source_sha256": "2d1b56fe4fb371b745f3b8880378d84aa6dc179d8b9f6ef017c411f65042e599",
-      "sha256": "7e7a4ebd677112df4b45342998e84c732ab54de7c4edeb90f54742bc20fbec89",
+      "sha256": "c704b29dcdab3abe9f12975772127ff374e81589c7feeecc43e1a61b224da1bb",
       "changes": [
-        "Supervise Quickshell, wallpaper, idle, Night Light and the Settings watcher in the portable session."
+        "Supervise Quickshell, wallpaper, idle, Night Light and the Settings watcher in the portable session.",
+        "Keep standard Fontconfig environment propagation."
       ],
       "previous_captures": [
         {
@@ -4702,9 +4714,10 @@
       "source": "/home/przvl/.config/mozilla/firefox/cworvt8v.default-release/chrome/userChrome.css",
       "changes": [
         "Capture the local hidden extra tab controls and pinned uBlock icon, plus menu/extensions positioning with Customize-mode and toolbar-overflow handling; retain existing appearance rules.",
-        "Rename custom CSS variables from the source-project prefix to the functional Firefox prefix in definitions and references."
+        "Rename custom CSS variables from the source-project prefix to the functional Firefox prefix in definitions and references.",
+        "Use regular weight for the address bar."
       ],
-      "sha256": "0ee5fe0eab0df0ed92e02c780916c5c3749af34550baab28f372c46d0464a9cf",
+      "sha256": "a5f1f87cb9679b18bf96a5672569950d7132d77fb89b23253a6bb29f053e9ead",
       "previous_captures": [
         {
           "path": "browser/firefox/chrome/userChrome.css",
@@ -4853,8 +4866,10 @@
       "commit": null,
       "source": "/home/przvl/.config/fontconfig/conf.d/99-jetbrains-mono.conf",
       "source_sha256": "3e677f2312d66603952ec91b194f84a119c3745ed16973b959667012df788463",
-      "sha256": "3e677f2312d66603952ec91b194f84a119c3745ed16973b959667012df788463",
-      "changes": []
+      "sha256": "2634e4451deeffd29f05e1ae8ffde7fe3312287394f393e10f89362ce813db77",
+      "changes": [
+        "Prefer JetBrainsMono Nerd Font for system-ui as well as serif and sans-serif."
+      ]
     },
     {
       "path": "desktop/common/config/fontconfig/fonts.conf",
@@ -5681,9 +5696,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "packaging/*-settings/default.nix",
       "source_sha256": "6f1a594f15950480a43ffff700d24a7c29a8bfba8420ad73bb36f751d70972b4",
-      "sha256": "9c1392c112f29df30d02e48a89f0e6a0869714f808c41852e7deec2f474c3cff",
+      "sha256": "18b5fc5afc12fe4aabf5ad01ce9216db5bda844c13398ec6c2e08ca022f9bff7",
       "changes": [
-        "Resolve the app code and the target Python interpreter from user paths."
+        "Resolve the app code and the target Python interpreter from user paths.",
+        "Use the session Fontconfig settings."
       ]
     },
     {
@@ -5705,9 +5721,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/environments/hyprland.nix",
       "source_sha256": "2d1b56fe4fb371b745f3b8880378d84aa6dc179d8b9f6ef017c411f65042e599",
-      "sha256": "85f111db27f34a51f0cee3608a672472f7798991c1352d6bb9a0fe617caeba96",
+      "sha256": "53df8af3b5676f91b7a3ef62ea25f776f02dd0993a577e2e772ecb3bb5044022",
       "changes": [
-        "Start Quickshell with its local QML config, avoid duplicate instances and select the application Fontconfig environment."
+        "Start Quickshell with its local QML config, avoid duplicate instances and select the application Fontconfig environment.",
+        "Use the session Fontconfig settings."
       ]
     },
     {
@@ -5729,21 +5746,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/environments/hyprland.nix",
       "source_sha256": "2d1b56fe4fb371b745f3b8880378d84aa6dc179d8b9f6ef017c411f65042e599",
-      "sha256": "f14168dee985fe8278ee3c3a6d3e9c603e697b22bdaf9efb641e03867fc3010a",
+      "sha256": "3c0f2cc2e663e8fe96700e9d41083a0fb73b0b71d906f422b83c37a5cc717da7",
       "changes": [
-        "Resolve Ghostty from PATH with a functional app ID, an XDG-local glass overlay and optional Terminus sizing."
-      ]
-    },
-    {
-      "path": "desktop/hyprland/config/hypr/fontconfig.conf",
-      "snapshot": "snapshot-29",
-      "captured": "2026-11-17",
-      "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
-      "source": "home/przvl/environments/hyprland.nix",
-      "source_sha256": "2d1b56fe4fb371b745f3b8880378d84aa6dc179d8b9f6ef017c411f65042e599",
-      "sha256": "c08f8ddeee1c78cf28d3743b1f894244f1dc24a243737eadcaafb28570b1e580",
-      "changes": [
-        "Extract the Tamsyn Bold session override and use the installed Fontconfig font search paths."
+        "Resolve Ghostty from PATH with a functional app ID, an XDG-local glass overlay and optional Terminus sizing.",
+        "Inherit the shared Ghostty font and retain optional size control."
       ]
     },
     {
@@ -5778,10 +5784,11 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/config/quickshell/shell.qml",
       "source_sha256": "a573b5367eb58fcf227be139840b78f55cb0a2605913f73b29a9be81bd95f96b",
-      "sha256": "9412192e735ca3db7589be92e00262fb470d09f1d716343166b2b11f582d7079",
+      "sha256": "d5cf076855de23c8bc8ab4e9dfa50e8e29a2699b238d22db933e12069f4609fc",
       "changes": [
         "Resolve local helpers and Settings runtime commands at run time. Discover battery, backlight, night light and power-profile capabilities.",
-        "Use functional layer namespaces and a general workspace icon. Retain the workspace, clock/calendar and system-control panes."
+        "Use functional layer namespaces and a general workspace icon. Retain the workspace, clock/calendar and system-control panes.",
+        "Use JetBrainsMono Nerd Font throughout the bar and its panels."
       ]
     },
     {
@@ -5827,8 +5834,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/config/wofi-glass.css",
       "source_sha256": "a9762d05f0dd6fcb9d4a36787f8767a7756ae1983e00c1a957a9deb998b89881",
-      "sha256": "a9762d05f0dd6fcb9d4a36787f8767a7756ae1983e00c1a957a9deb998b89881",
-      "changes": []
+      "sha256": "7f57448223ac5953ec3e55f0615c422a91f948fc982811fd3e5d53835b9961d4",
+      "changes": [
+        "Use JetBrainsMono Nerd Font for both menus."
+      ]
     },
     {
       "path": "desktop/hyprland/session/systemd/user/workstation-hyprland-nightlight.service",
@@ -5909,9 +5918,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "packaging/*-settings/src/hyprland.css",
       "source_sha256": "2adbc1a6467ba55b7eb1a3001ee2f2e1dd18ba1c00001955fe764e4773265f12",
-      "sha256": "061a967eadb874b0f8555e948ca39ea08a550b85ec961d84e91c6d8fad645e20",
+      "sha256": "c8405c5cde1a77cd8e39733962dfbb47809c9f54c35ee2e2ee841be9186ca111",
       "changes": [
-        "Adapt the glass stylesheet selectors to the settings app identity."
+        "Adapt the glass stylesheet selectors to the settings app identity.",
+        "Use JetBrainsMono Nerd Font in Desktop Settings."
       ]
     },
     {
@@ -6005,9 +6015,10 @@
       "commit": "3df1b4e5ce9c2959a776b2c9421c5e5396bb0c00",
       "source": "home/przvl/programs/terminal.nix",
       "source_sha256": "962df8616e87b97a95ca15c10d89dccdd62d0b3ddc77556abc1516cefef26dba",
-      "sha256": "3729c25a828754c1ed1054b2696bc322c4e807075e3820409fb338980b39cf68",
+      "sha256": "9f1e7839613c35d8c20a0081e7e4438fdcffb32fc010a36f2a02aeed5693fa24",
       "changes": [
-        "Extract portable Bash, colors, fonts and terminal behavior from the shared Ghostty settings."
+        "Extract portable Bash, colors, fonts and terminal behavior from the shared Ghostty settings.",
+        "Select the Mono variant in Ghostty."
       ]
     },
     {
@@ -6067,9 +6078,10 @@
       "commit": "9f42496a7a6d633cee92ebbb178f3c2a87dbe066",
       "source": "config/starship.toml",
       "source_sha256": "2ed064dff3e32b81a1d585c7601c2c784ef251634f4d606269aa034cccc158a5",
-      "sha256": "2ed064dff3e32b81a1d585c7601c2c784ef251634f4d606269aa034cccc158a5",
+      "sha256": "1610f323d8ec9529d813bff279378e3f73b02207f37226760be45a07bd03199f",
       "changes": [
-        "Capture the Arch/Tokyo Night prompt with OS, directory and Git status segments, command duration, and success/error symbols."
+        "Capture the Arch/Tokyo Night prompt with OS, directory and Git status segments, command duration, and success/error symbols.",
+        "Update the prompt comment to reflect the terminal font."
       ]
     }
   ]

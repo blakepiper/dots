@@ -6,7 +6,7 @@ Super+S opens a GTK 3 settings window in the collected [Hyprland session](../REA
 
 Keep the [application files](.) together and put [desktop-settings](../bin/desktop-settings) and [desktop-settings-apply](../bin/desktop-settings-apply) together on the session PATH. Symlinks to the checked-out helpers resolve the adjacent application directory. If you copy the helpers, place this directory at `$XDG_CONFIG_HOME/hypr/desktop-settings` or set `DESKTOP_SETTINGS_DIR` to its location. `XDG_CONFIG_HOME` defaults to `~/.config`. The optional [desktop entry](applications/org.local.DesktopSettings.desktop) can go in `$XDG_DATA_HOME/applications`, usually `~/.local/share/applications`.
 
-Run the [Hyprland session backend](../session/README.md) for settings restoration, the managed Hypridle screen-off timer and Hyprsunset. The window uses the Hyprland stylesheet in the session and falls back to the base style with `DESKTOP_SETTINGS_GLASS=0`. The stylesheet uses Terminus (TTF) when installed. The session can set `HYPRLAND_APP_FONTCONFIG_FILE` to expose application fonts independently of the bar font.
+Run the [Hyprland session backend](../session/README.md) for settings restoration, the managed Hypridle screen-off timer and Hyprsunset. The window uses the Hyprland stylesheet in the session and falls back to the base style with `DESKTOP_SETTINGS_GLASS=0`. Both stylesheets use JetBrainsMono Nerd Font.
 
 ## Dependencies and behavior
 
