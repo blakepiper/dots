@@ -715,6 +715,12 @@
         "desktop/hyprland/config/hypr/fontconfig.conf"
       ],
       "validation": "Bash, JavaScript, QML, TOML, JSON, Ghostty and Fontconfig checks. No desktop settings activated."
+    },
+    "snapshot-33": {
+      "captured": "2026-12-06",
+      "commit": null,
+      "description": "Capture the local office wallpaper without image edits.",
+      "validation": "Image decoded and visually reviewed. Source and collection bytes match."
     }
   },
   "files": [
@@ -6083,6 +6089,16 @@
         "Capture the Arch/Tokyo Night prompt with OS, directory and Git status segments, command duration, and success/error symbols.",
         "Update the prompt comment to reflect the terminal font."
       ]
+    },
+    {
+      "path": "walls/larpoffice.png",
+      "snapshot": "snapshot-33",
+      "captured": "2026-12-06",
+      "commit": null,
+      "source": "/home/przvl/Downloads/larpoffice.png",
+      "source_sha256": "6606424903820bf88d9d234c3ecea819a595ed2475ca2d318e25314086c10f6c",
+      "sha256": "6606424903820bf88d9d234c3ecea819a595ed2475ca2d318e25314086c10f6c",
+      "changes": []
     }
   ]
 }
