@@ -49,3 +49,7 @@ The account path identifies the capture source; adapt it to the target user. Wal
 ## Office wallpaper capture
 
 `snapshot-33`, captured 2026-12-06, adds `larpoffice.png` from `~/Downloads/larpoffice.png` as an unchanged 1672 × 941 PNG. No source commit is available. The image was decoded and visually reviewed. The source and collection share SHA-256 `6606424903820bf88d9d234c3ecea819a595ed2475ca2d318e25314086c10f6c`. Capture metadata is recorded in [sources.json](../docs/sources.json).
+
+## ns.png wallpaper capture
+
+`snapshot-34`, captured 2026-12-09, adds `ns.png` from `~/Downloads/ns.png` as an unchanged 1920 × 1080 PNG. No source commit is available. The image was decoded and visually reviewed. The source and collection share SHA-256 `02ad1184cafa97509a821b793c8458cf5a16d8d6899a59a71fb8139d4ba5875f`. Capture metadata is recorded in [sources.json](../docs/sources.json).

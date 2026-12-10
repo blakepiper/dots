@@ -721,6 +721,12 @@
       "commit": null,
       "description": "Capture the local office wallpaper without image edits.",
       "validation": "Image decoded and visually reviewed. Source and collection bytes match."
+    },
+    "snapshot-34": {
+      "captured": "2026-12-09",
+      "commit": null,
+      "description": "Capture the local ns.png wallpaper without image edits.",
+      "validation": "Image decoded and visually reviewed. Source and collection bytes match."
     }
   },
   "files": [
@@ -6098,6 +6104,16 @@
       "source": "/home/przvl/Downloads/larpoffice.png",
       "source_sha256": "6606424903820bf88d9d234c3ecea819a595ed2475ca2d318e25314086c10f6c",
       "sha256": "6606424903820bf88d9d234c3ecea819a595ed2475ca2d318e25314086c10f6c",
+      "changes": []
+    },
+    {
+      "path": "walls/ns.png",
+      "snapshot": "snapshot-34",
+      "captured": "2026-12-09",
+      "commit": null,
+      "source": "/home/przvl/Downloads/ns.png",
+      "source_sha256": "02ad1184cafa97509a821b793c8458cf5a16d8d6899a59a71fb8139d4ba5875f",
+      "sha256": "02ad1184cafa97509a821b793c8458cf5a16d8d6899a59a71fb8139d4ba5875f",
       "changes": []
     }
   ]
